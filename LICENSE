@@ -1,0 +1,17 @@
+Creative Commons Legal Code
+
+CC0 1.0 Universal
+
+The CKB Knowledge Graph artifacts (graph.json, GRAPH_REPORT.md, cache files,
+and any derivative graph data) are released under CC0 1.0 Universal
+(Public Domain Dedication).
+
+You may copy, modify, distribute, and use the graph artifacts, even for
+commercial purposes, all without asking permission.
+
+Source files included in the `sources/` directory of releases retain
+their ORIGINAL licenses (mostly MIT and Apache 2.0). Each source repo's
+LICENSE file is preserved. See sources/LICENSES.md in releases for the
+per-repo summary.
+
+Full CC0 text: https://creativecommons.org/publicdomain/zero/1.0/legalcode

@@ -1,0 +1,18 @@
+# Build outputs
+graphify-out/
+sources/
+*.tar.gz
+*.zip
+
+# Graphify temp files
+.graphify_*
+.graphify_python
+
+# Editor
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
